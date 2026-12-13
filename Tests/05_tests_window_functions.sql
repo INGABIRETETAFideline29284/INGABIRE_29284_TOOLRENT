@@ -1,0 +1,73 @@
+/*
+=========================================================
+Student Name : INGABIRE Teta Fideline
+Student ID   : 29284
+Group        : Group B
+Project Name : ToolRent: Equipment tool rental & travel gear
+=========================================================
+*/
+SET SERVEROUTPUT ON;
+
+
+SELECT COUNT(*) AS ROW_NUMBER_RESULTS
+FROM (
+    SELECT
+        ROW_NUMBER() OVER (
+            ORDER BY ORDER_DATE, ORDER_ID
+        ) AS RN
+    FROM RENTAL_ORDER
+);
+
+
+SELECT COUNT(*) AS CUSTOMER_RANK_RESULTS
+FROM (
+    SELECT
+        RANK() OVER (
+            ORDER BY NVL(SUM(r.TOTAL_AMOUNT), 0) DESC
+        ) AS CUSTOMER_RANK
+    FROM CUSTOMER c
+    LEFT JOIN RENTAL_ORDER r
+        ON c.CUSTOMER_ID = r.CUSTOMER_ID
+    GROUP BY c.CUSTOMER_ID
+);
+
+
+SELECT COUNT(*) AS LAG_LEAD_RESULTS
+FROM (
+    SELECT
+        LAG(TOTAL_AMOUNT) OVER (
+            ORDER BY ORDER_DATE, ORDER_ID
+        ) AS PREVIOUS_AMOUNT,
+        LEAD(TOTAL_AMOUNT) OVER (
+            ORDER BY ORDER_DATE, ORDER_ID
+        ) AS NEXT_AMOUNT
+    FROM RENTAL_ORDER
+);
+
+
+SELECT
+    NVL(SUM(TOTAL_AMOUNT), 0) AS DATABASE_TOTAL,
+    NVL(MAX(RUNNING_REVENUE), 0) AS RUNNING_TOTAL
+FROM (
+    SELECT
+        TOTAL_AMOUNT,
+        SUM(TOTAL_AMOUNT) OVER (
+            ORDER BY ORDER_DATE, ORDER_ID
+            ROWS BETWEEN UNBOUNDED PRECEDING
+            AND CURRENT ROW
+        ) AS RUNNING_REVENUE
+    FROM RENTAL_ORDER
+);
+
+
+SELECT COUNT(*) AS EQUIPMENT_RANK_RESULTS
+FROM (
+    SELECT
+        RANK() OVER (
+            ORDER BY COUNT(r.ORDER_ID) DESC
+        ) AS EQUIPMENT_RANK
+    FROM INVENTORY i
+    LEFT JOIN RENTAL_ORDER r
+        ON i.EQUIPMENT_ID = r.EQUIPMENT_ID
+    GROUP BY i.EQUIPMENT_ID
+);
