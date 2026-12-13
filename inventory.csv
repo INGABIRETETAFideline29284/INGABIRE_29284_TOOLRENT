@@ -1,0 +1,101 @@
+id,product_name,category,availability,last_maintenance
+1,Heavy Duty Monitor,Water Sports,1,2021-07-02 13:36:30
+2,Premium Planter,Climbing,16,2023-01-16 17:09:29
+3,Premium Speaker,Water Sports,15,2022-03-20 14:02:18
+4,Vintage Mug,Climbing,12,2020-04-08 14:49:44
+5,Travel Umbrella,Camping,7,2022-11-17 10:27:51
+6,Standard Mug,Camping,1,2020-03-25 16:26:58
+7,Essential Speaker,Climbing,12,2023-07-05 16:28:26
+8,Eco Bottle,Camping,5,2020-11-06 11:41:06
+9,Essential Kettle,Camping,10,2021-06-23 19:13:34
+10,Pro Mug,Camping,12,2022-07-08 11:43:38
+11,Premium Mug,Camping,18,2020-11-14 12:56:26
+12,Eco Router,Water Sports,11,2020-10-08 11:03:21
+13,Travel Umbrella,Climbing,13,2021-04-23 15:02:06
+14,Classic Keyboard,Climbing,14,2022-12-09 15:05:32
+15,Deluxe Router,Climbing,11,2023-04-01 09:58:08
+16,Pro Monitor,Camping,17,2021-11-15 16:27:12
+17,Essential Watch,Water Sports,11,2021-06-28 13:22:02
+18,Travel Bottle,Camping,2,2020-03-17 14:16:40
+19,Standard Mug,Climbing,16,2020-02-28 12:38:32
+20,Portable Desk Lamp,Camping,12,2021-12-02 17:03:39
+21,Pro Bottle,Camping,10,2021-07-19 08:09:10
+22,Insulated Blender,Camping,11,2021-11-06 14:23:38
+23,Eco Speaker,Camping,17,2021-08-28 13:46:41
+24,Standard Bottle,Climbing,1,2020-12-27 16:46:26
+25,Wireless Mug,Camping,18,2022-01-19 13:03:50
+26,Deluxe Notebook,Camping,7,2020-07-22 13:55:42
+27,Compact Lantern,Water Sports,0,2023-10-10 13:01:55
+28,Pro Keyboard,Camping,17,2022-02-28 09:48:23
+29,Premium Kettle,Climbing,11,2023-02-03 11:03:00
+30,Slim Desk Lamp,Climbing,14,2021-01-18 13:30:27
+31,Ultra Backpack,Climbing,15,2022-04-16 10:08:31
+32,Heavy Duty Toolkit,Camping,9,2021-09-17 17:00:56
+33,Portable Chair,Camping,5,2023-02-08 10:45:46
+34,Classic Pan,Camping,13,2020-01-23 10:39:07
+35,Slim Speaker,Camping,7,2023-07-25 10:34:51
+36,Essential Monitor,Water Sports,20,2020-07-17 19:37:21
+37,Eco Desk Lamp,Camping,3,2020-05-09 07:01:07
+38,Wireless Tent,Camping,20,2021-01-25 11:11:52
+39,Travel Charger,Camping,10,2023-09-24 08:51:39
+40,Deluxe Umbrella,Water Sports,13,2020-09-15 14:02:54
+41,Standard Backpack,Camping,1,2022-10-12 12:37:31
+42,Heavy Duty Keyboard,Climbing,18,2022-04-17 17:16:25
+43,Slim Desk Lamp,Camping,6,2021-04-09 01:18:01
+44,Portable Jacket,Camping,9,2020-12-11 13:46:02
+45,Wireless Lantern,Camping,4,2022-10-24 14:11:27
+46,Portable Tripod,Camping,6,2020-12-06 11:49:01
+47,Eco Monitor,Camping,2,2020-07-11 14:16:56
+48,Portable Speaker,Climbing,8,2021-02-06 09:05:45
+49,Wireless Monitor,Camping,14,2022-12-22 09:19:09
+50,Pro Chair,Water Sports,16,2021-03-20 16:17:51
+51,Travel Chair,Camping,20,2023-04-14 07:16:33
+52,Essential Bottle,Camping,10,2020-08-23 18:36:09
+53,Modern Kettle,Camping,11,2022-05-27 04:22:59
+54,Compact Charger,Camping,4,2021-06-28 10:18:11
+55,Standard Bottle,Camping,11,2020-07-08 14:08:56
+56,Ultra Umbrella,Camping,12,2023-03-16 12:27:20
+57,Slim Blender,Camping,4,2021-02-19 13:49:12
+58,Premium Watch,Camping,13,2022-02-01 17:45:24
+59,Modern Tent,Camping,17,2021-02-13 17:33:40
+60,Pro Blender,Camping,8,2023-03-25 08:18:01
+61,Mini Charger,Water Sports,6,2021-02-25 09:37:07
+62,Compact Monitor,Water Sports,0,2022-11-25 14:09:55
+63,Wireless Blender,Water Sports,0,2023-07-11 19:14:08
+64,Travel Headphones,Camping,12,2020-06-26 15:23:44
+65,Mini Backpack,Water Sports,1,2023-04-13 15:25:57
+66,Slim Monitor,Camping,16,2022-07-14 15:58:56
+67,Standard Watch,Climbing,6,2021-10-24 17:58:26
+68,Heavy Duty Kettle,Camping,16,2021-05-17 16:09:46
+69,Heavy Duty Keyboard,Climbing,12,2021-03-22 14:40:23
+70,Insulated Planter,Camping,17,2022-12-27 08:44:39
+71,Portable Monitor,Water Sports,4,2023-06-15 09:16:27
+72,Ultra Tripod,Camping,10,2023-08-09 17:42:52
+73,Premium Chair,Climbing,10,2022-03-20 15:16:30
+74,Folding Mug,Water Sports,13,2023-01-24 14:15:30
+75,Eco Tent,Camping,16,2021-02-22 14:26:34
+76,Classic Watch,Camping,9,2023-04-03 04:51:23
+77,Insulated Pan,Camping,5,2022-09-03 16:09:33
+78,Travel Kettle,Water Sports,11,2023-07-01 09:15:16
+79,Portable Blender,Climbing,4,2021-07-22 20:13:12
+80,Essential Jacket,Camping,12,2021-09-07 16:41:00
+81,Smart Speaker,Camping,3,2023-12-06 13:53:15
+82,Wireless Notebook,Camping,5,2022-10-09 16:33:43
+83,Eco Router,Camping,17,2022-05-21 08:07:32
+84,Compact Jacket,Camping,5,2021-05-28 12:06:38
+85,Standard Lantern,Climbing,3,2020-04-19 18:07:15
+86,Standard Keyboard,Camping,20,2021-11-25 15:03:50
+87,Wireless Backpack,Camping,19,2020-01-12 13:18:51
+88,Modern Tent,Camping,10,2023-04-09 13:49:40
+89,Smart Pan,Camping,15,2022-12-16 14:57:03
+90,Heavy Duty Notebook,Climbing,0,2022-05-28 18:20:42
+91,Wireless Keyboard,Climbing,12,2022-07-25 13:08:38
+92,Compact Blender,Water Sports,15,2020-09-29 06:40:53
+93,Insulated Jacket,Camping,9,2021-07-01 09:46:49
+94,Essential Desk Lamp,Camping,16,2021-08-30 16:02:09
+95,Slim Chair,Camping,7,2023-05-22 10:33:15
+96,Slim Notebook,Climbing,2,2023-12-26 14:09:23
+97,Folding Blender,Climbing,6,2022-01-02 15:55:41
+98,Deluxe Planter,Camping,3,2023-12-18 08:34:55
+99,Heavy Duty Camera,Camping,9,2023-06-29 08:01:42
+100,Portable Blender,Climbing,11,2023-07-15 12:54:48
